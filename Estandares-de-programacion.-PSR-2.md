@@ -10,12 +10,12 @@ El estándar PSR-3 no lo veremos porque se refiere únicamente a sistema de logs
 
 Este estándar también forma parte de los estándares de programación en PHP propuestos por el [php-fig (Grupo de interoperatibilidad para Frameworks PHP)](http://www.php-fig.org).
 
-###PSR-2 - Guía de estilo de código.
+### PSR-2 - Guía de estilo de código.
 
 Orientado a dar formato al código PHP.
 Su objetivo es reducir la dificultad cuando se lee código de diferentes autores. (Y de uno mismo!! jeje)
 
-####Código  
+#### Código  
 
 - El código **DEBE** seguir el estándar PSR-1.
 
@@ -45,7 +45,7 @@ Su objetivo es reducir la dificultad cuando se lee código de diferentes autores
 	abstract class Controller extends BaseController {...}
 ```
 
-####Clases  
+#### Clases  
 
 - Las llaves de apertura de las clases **DEBEN** ir en la línea siguiente, y las llaves de cierre **DEBEN** ir en la línea siguiente al cuerpo de la clase.
 ```
@@ -72,7 +72,7 @@ Su objetivo es reducir la dificultad cuando se lee código de diferentes autores
 	}
     ```
 
-####Métodos, propiedades y funciones.
+#### Métodos, propiedades y funciones.
 	
 - Las llaves de apertura de los métodos **DEBEN** ir en la línea siguiente, y las llaves de cierre **DEBEN** ir en la línea siguiente al cuerpo del método.
 ```
@@ -140,7 +140,7 @@ Su objetivo es reducir la dificultad cuando se lee código de diferentes autores
         }
 ```		
 
-####Estructuras de control.
+#### Estructuras de control.
 
 - Las palabras clave de las estructuras de control **DEBEN** tener un espacio después de ellas, las llamadas a los métodos y las funciones **NO DEBEN** tenerlo.
 
@@ -233,7 +233,7 @@ Su objetivo es reducir la dificultad cuando se lee código de diferentes autores
         }
 ```
 
-####Closures.
+#### Closures.
 
 - Las closures **DEBEN** declararse con un espacio después de la palabra clave `function`, y un espacio antes y después de la palabra clave `use`.
 
@@ -268,11 +268,11 @@ Su objetivo es reducir la dificultad cuando se lee código de diferentes autores
         };
 ```
 
-####Palabras clave.
+#### Palabras clave.
 
 - Las palabras clave de PHP **DEBEN** estar en minúsculas. Las constantes de PHP `true`, `false` y `null` **DEBEN** estar en minúsculas.
 	
-###Fuentes y más información:
+### Fuentes y más información:
 
 [Estándares de programación en PHP (PSR-1 y PSR-4)](https://github.com/jatubio/5minutos_laravel/wiki/Estandares-de-programacion.-PSR-1-y-PSR-4)
 
