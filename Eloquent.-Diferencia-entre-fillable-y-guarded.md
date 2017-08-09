@@ -76,7 +76,7 @@ De ese modo, Laravel asignará a tu modelo todos los atributos recibidos excluye
 Puedes obtener más información de todo el proceso, estudiando el método `fill()` en el archivo   
 `vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php`.
 
-####Más información.
+#### Más información.
 
 En esta página tienes una implementación de este sistema de protección adaptado a varios perfiles/contextos: http://laravel.io/bin/MOBxQ
 No confundas estas propiedades con `$hidden` que se usa en el proceso de serialización a JSON del modelo. (http://laravel.com/docs/master/eloquent-serialization#hiding-attributes-from-json)
