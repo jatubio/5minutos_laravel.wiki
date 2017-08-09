@@ -1,5 +1,5 @@
 # 5minutos_Laravel  
-##Laravel en 5 minutos (Notas rápidas)
+## Laravel en 5 minutos (Notas rápidas)
 
 Este repo es una [Wiki](https://github.com/jatubio/5minutos_laravel/wiki) dónde recojo mis notas rápidas sobre Laravel 5.
 
