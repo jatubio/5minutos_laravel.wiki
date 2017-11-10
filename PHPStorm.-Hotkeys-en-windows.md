@@ -92,3 +92,11 @@ Para aquellas que he redefinido, la combinación original aparece a la derecha e
 | `F12`                                           | Mover el foco a la última ventana de herramientas          |
 | `Esc`                                           | Mover el foco al editor                                    |
 | `Mays+Esc`                                      | Mover el foco al editor y Cerrar Ventana                   |
+                                                                                                               
+**Relacionadas con el Debug del proyecto**                                                                                                   
+                                                                                                               
+| *Teclas*                                        | *Acción*                                                   |
+|-------------------------------------------------|----------                                                  |
+| `F7`                                            | Salta a clase o funcion encontrada                         |
+| `F8`                                            | Linea por linea del bloque de codigo de la funcion         |
+| `F9`                                            | Termina el debug del proyecto                              |
