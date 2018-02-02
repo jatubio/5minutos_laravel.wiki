@@ -1,4 +1,4 @@
-###Resumen sobre DDD. Domain Driven Design.
+### Resumen sobre DDD. Domain Driven Design.
 
 Resumen para introducirse en el desarrollo orientado a dominios. Esta es una interpretación personal de la información que he leído en varios lugares. Una de mis mayores fuentes de información ha sido el libro Domain Driven Design Quickly.
 
@@ -10,7 +10,7 @@ DDD no define implementaciones, define conceptos y 'reglas de implementación'. 
 
 >**Nota:** Esta entrada continúa en desarrollo.
 
-####Lenguaje Ubicuo: Ubiquitous Language
+#### Lenguaje Ubicuo: Ubiquitous Language
 
 El lenguaje ubicuo es un término que introdujo Eric Evans en su libro sobre DDD (__Domain Driven Design__) como propuesta para crear un lenguaje común entre los programadores y los usuarios.
 
@@ -24,7 +24,7 @@ Con este tipo de nombres, el código se documenta por sí mismo:
 
 Habitualmente los nombres representan objetos y los verbos métodos.
 
-####Capas de la arquitectura
+#### Capas de la arquitectura
 
 Se proponen cuatro capas conceptuales:
 
@@ -46,7 +46,7 @@ Se proponen cuatro capas conceptuales:
  
 Dado que son capas conceptuales, su implementación puede ser muy variada y en una misma aplicación, tendremos partes o componentes que formen parte de cada una de estas capas. Por ejemplo, en una aplicación web desarrollada con Laravel, Las vistas formarían parte de la capa de Interface, pero Sass o Less, por ejemplo, serían parte de la infraestructura. Algunos componentes del Framework formarían parte de la infraestructura (Eloquent, Caches, etc...) y otros componentes formarían parte de la aplicación (Controladores, Comandos, Eventos, etc..). Los modelos, por ejemplo, formarían parte de la capa de Dominio.  
 
-####Entidades (Entities).
+#### Entidades (Entities).
 
 Cualquier objeto del dominio que mantiene un estado y comportamiento más allá de la ejecución de la aplicación y que necesita ser distinguido de otro que tenga las mismas propiedades y comportamientos, es una Entidad. A cada instancia, por tanto, se le debe asignar un identificador único. 
 
@@ -70,7 +70,7 @@ Pueden contener otras entidades y objetos de valor.
 
 > Habitualmente, los nombres que aparezcan en las reglas de negocio se convertirán en entidades o en objetos de valor.
 
-####Objetos de valor (Value Objects).
+#### Objetos de valor (Value Objects).
 
 Cuando un objeto no llega a ser entidad, se le considera un objeto de valor. Los objetos de valor dentro de una aplicación son indistinguibles unos de otros. Consisten únicamente en un conjunto de propiedades y comportamientos pero no mantienen identidad alguna. Sí es posible que mantengan un estado, pero este se pierde al terminar la aplicación.
 
@@ -88,7 +88,7 @@ Ejemplos:
 
 - Un número de teléfono podría componerse de prefijo internacional y número. (Y compañía telefónica)
 
-####Servicios (Services).
+#### Servicios (Services).
 
 La mayoría de los verbos del lenguaje ubicuo se convertirán en métodos de los objetos de la capa de negocios. Pero hay verbos o comportamientos que no es fácil concretar a cual de los objetos corresponden. Esos comportamientos suelen ser en realidad Servicios.
 
@@ -112,7 +112,7 @@ Algunas claves para distinguirlos:
 
 > Habitualmente, los verbos que aparezcan en las reglas de negocio se convertirán en servicios o en métodos de las entidades u objetos de valor.
 
-####Módulos (Modules).
+#### Módulos (Modules).
 
 Los módulos permiten seguir con facilidad el concepto de 'acoplamientos débiles y alta cohesión'. Cuando una aplicación comienza a ser compleja, es preferible dividirla en módulos.
 
@@ -126,7 +126,7 @@ Dado que los módulos suelen contener varios objetos, es preferible implementar 
 
 Si un módulo comienza a volverse complejo durante el desarrollo, considera refactorizarlo y convertirlo a su vez en varios módulos más pequeños.
 
-####Agregados (Aggregates).
+#### Agregados (Aggregates).
 
 Mientras los módulos suelen estar formados de clases relacionadas con los servicios o la funcionalidad de la aplicación, los agregados son grupos de entidades relacionadas entre sí a nivel de negocio.
 
@@ -142,7 +142,7 @@ En las aplicaciones desarrolladas en Laravel, no accedemos al fichero de configu
 
 En el ejemplo anterior de la dirección del Usuario, tendríamos un agregado que incluiría la clase Usuario, la clase Dirección y la clase Portal. Si el interface permite que el usuario modifique su dirección, la implementación correcta en este caso sería: `$user->updateAddress($newAddress)`.
 
-####Factorías (Factories).
+#### Factorías (Factories).
 
 Cuando la creación de una entidad o un agregado se convierte en un proceso complejo, delegamos esa responsabilidad en una Factoría. Las factorías son clases encargadas de crear entidades o agregados, construyendo todas las entidades contenidas en ellos. Son útiles especialmente cuando las reglas de creación de estas entidades o agregados son complejas.
 
@@ -169,7 +169,7 @@ Si el proceso de creación no es complejo, es preferible utilizar en su lugar un
 - El proceso de implementación forma parte de las reglas de negocio y responsabilidades de la Entidad o del Cliente, ya que quieren elegir la Estrategia de implementación. En este caso, usaríamos el patrón Estrategia (Strategy) en lugar del patrón Factoría.
 - La clase es sencilla y no hay herencia.
 
-####Repositorios (Repository).
+#### Repositorios (Repository).
 
 En una aplicación desarrollada siguiendo los conceptos de la OOP, la aplicación necesita mantener un puntero a cada objeto o entidad creadas. El Repositorio es el responsable de proporcionar a la aplicación esos punteros. De ese modo, es el Repositorio quien conoce qué mecanismo se está utilizando para implementar la persistencia. En algunas implementaciones el repositorio actuará también como 'Factoría', mientras en otras hará de intermediario entre estas y la capa de negocio de la aplicación.
 
@@ -182,6 +182,6 @@ Habitualmente, el interface de un Repositorio será similar al del sistema de pe
 Aunque un Repositorio puede ser visto como una Factoría, cuando se le solicite una entidad que no exista en el sistema de persistencia, debería delegar la responsabilidad de crear la nueva entidad a una Factoría y devolver la instancia o el objeto que reciba de esta.
 
 
-####Fuentes:
+#### Fuentes:
 
 [Libro gratuito: Domain Driven Design Quickly](http://www.infoq.com/minibooks/domain-driven-design-quickly)
