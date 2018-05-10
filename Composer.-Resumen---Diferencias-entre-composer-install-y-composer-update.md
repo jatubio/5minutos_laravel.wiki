@@ -1,5 +1,3 @@
-## Composer. Resumen - Diferencias entre composer install y composer update.
-
 ### Comando install
 
 1. La primera vez (no existe `composer.lock`), lee las dependencias de nuestra aplicación del fichero `composer.json`.
