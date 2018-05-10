@@ -1,4 +1,4 @@
-##Composer. Resumen - Diferencias entre composer install y composer update.
+## Composer. Resumen - Diferencias entre composer install y composer update.
 
 ### Comando install
 
