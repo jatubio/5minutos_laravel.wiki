@@ -148,7 +148,7 @@ Cuando la creación de una entidad o un agregado se convierte en un proceso comp
 
 Las Factorías permiten abstraer y separar la lógica y reglas de creación de una entidad y dejar en las entidades únicamente las reglas de negocio que son inherentes a ellas.
 
-De este modo, cumplimos con el Principio de Simple Responsabilidad delegando la creación de la entidad fuera de esta y dejándole únicamente aquellas responsabilidades que fon parte fundamental de sus reglas de negocio.
+De este modo, cumplimos con el Principio de Simple Responsabilidad delegando la creación de la entidad fuera de esta y dejándole únicamente aquellas responsabilidades que son parte fundamental de sus reglas de negocio.
 
 Es importante que el proceso de creación sea atómico y que se lance una excepción en el caso de que haya un error durante el proceso en lugar de devolver un objeto erróneo o incompleto.
 
