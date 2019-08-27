@@ -67,7 +67,7 @@ Orientado a los nombres de los Namespaces, Clases y Ficheros. Su objetivo es fac
 	use Illuminate\Database\Migrations\Migration;
 	```
  Proveedor: `Illuminate`  
- Namespace: `Database\Migrations`  
+ Namespace: `Database\Schema y Database\Migrations`  
  Nombre de la Clase: `Blueprint y Migration`  
  
 - Todas las rutas **DEBEN** tener un Proveedor (Vendor Name).
