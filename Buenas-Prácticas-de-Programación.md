@@ -1,4 +1,4 @@
-###La caja negra: La importancia de la 'discreción'.
+### La caja negra: La importancia de la 'discreción'.
 
 En OOP, un principio muy importante es el que se suele llamar como 'La Caja Negra' o encapsulamiento. Ese principio es un metáfora de las cajas negras de los aviones. Y recomienda que por defecto las clases mantengan todo el código posible de forma privada. Exponiendo públicamente únicamente aquellas propiedades y métodos que sean imprescindibles para usar la clase.
 
@@ -6,11 +6,11 @@ De este modo, haremos nuestra clase más mantenible, flexible y tolerante a modi
 
 Yo lo suelo llamar también el principio de la 'discreción': Imagina que tus clases van a una fiesta o a una entrevista de trabajo, deberían ser lo más discretas posibles sobre sí mismas y contar sólo aquello que consideren imprescindible.
 
-####Utiliza __getters y setters__ para acceder a las propiedades o campos de las clases.
+#### Utiliza __getters y setters__ para acceder a las propiedades o campos de las clases.
 
 En lugar de exponer tus campos como públicos, utilizar métodos getters y setters para acceder a ellos. De ese modo, podrás validarlos y procesarlos antes de devolverlos o modificar su valor.
 
-###Código abierto para extensión y cerrado para modificación.
+### Código abierto para extensión y cerrado para modificación.
 
 En inglés: __Open/Closed Principle (OCP)__
 
@@ -18,7 +18,7 @@ Es decir, crea clases que otros no puedan modificar pero sí puedan extender. Es
 
 Por defecto, declara todos los campos o miembros de la clase como privados. Escribe métodos `get()` y `set()` únicamente cuando los necesites.
 
-###Mantén el código simple, estúpido
+### Mantén el código simple, estúpido
 
  - Mantén tu código simple.
 
@@ -33,7 +33,7 @@ Por defecto, declara todos los campos o miembros de la clase como privados. Escr
   Un método con más de 15 o 20 líneas puede ser una señal de que es demasiado complejo.
   
  
-###El Principio de Responsabilidad Simple. (SRP o Single Responsibility Principle).
+### El Principio de Responsabilidad Simple. (SRP o Single Responsibility Principle).
 
 - Aplica SRP a tus clases.
   
@@ -159,7 +159,7 @@ El flujo de trabajo propuesto por la metodología de pruebas TDD está basado en
  - Para ello usa un bucle en el que se crea cada vez una nueva entidad a partir del contador actual.
 
  http://blog.8thlight.com/uncle-bob/2014/05/08/SingleReponsibilityPrinciple.html
-###No te repitas (Don't Repeat Yourself o DRY)
+### No te repitas (Don't Repeat Yourself o DRY)
 
 Este principio es una filosofía de desarrollo que dice que ningún algoritmo debería aparecer más de una vez.
 
@@ -175,13 +175,13 @@ Piensa en ello como si estuvieras escribiendo un libro. En un idioma hay palabra
 
 > **Nota:** La clave para saber si un código o algoritmo está duplicado es buscar: ¿Qué reglas determinan ese código? ¿Qué cambio en esas reglas obligarían a modificar el código? Si el cambio en esas reglas afecta por igual a varios trozos de código o algoritmos, puede considerarse que están duplicados y que pueden abstraerse a un código o algoritmo común.
 
-###No cruces el puente antes de llegar a él.
+### No cruces el puente antes de llegar a él.
 
 En inglés este principio se llama __You aren’t going to need it (YAGNI)__ que se traduciría por 'No lo vas a necesitar'.
 
 La idea es no crear funcionalidades hasta que no las necesitemos. Ya que cada funcionalidad añade complejidad al código y en muchas ocasiones empezamos a implementar muchas funcionalidades del tipo 'Por si acaso' que no llegamos a usar nunca.
 
-###La ley de Demeter:
+### La ley de Demeter:
 
 Una clase sólo debe comunicarse con aquellas clases con las que esté directamente relacionada: Por herencia, porque las contiene o está contenida en ellas, porque se le ha pasado una instancia como argumento, etc...
 
@@ -191,7 +191,7 @@ Por ejemplo, evitar código como este:
 	return $this->mailMessage->html->header->status();
 ```
 
-###El Principio de Substitución de Liskov (__Liskov Substitution Principle o LSP__)
+### El Principio de Substitución de Liskov (__Liskov Substitution Principle o LSP__)
 
 Este principio dice: Las clases derivadas o heredadas deben ser sustituíbles por sus clases bases o padres.
 
@@ -215,7 +215,7 @@ Las claves de este principio son: (Referidas a la clase hereda o clase 'hija')
   Si devuelves una excepción, debe ser del mismo tipo que las excepciones devueltas por la clase base.
   Las reglas que lanzan una excepción no pueden ser más restrictivas que las de la clase base.
 
-###El Principio de Segregación de Interfaces (__Interface Segregation Principle o ISP__)
+### El Principio de Segregación de Interfaces (__Interface Segregation Principle o ISP__)
 
 Este principio dice textualmente: Ningún cliente (de una interface) debería estar obligado a implementar métodos que no utiliza.
 
@@ -226,7 +226,7 @@ Lo que promueve este principio es la separación de interfaces complejas en vari
 Si es necesario, podrías dividir una interfaces en varias intefaces más pequeñas y las clases implementar sólo aquellas interfaces que necesiten. Es decir, según este principio, una clase puede implementar más de una interface. Pero, ten en cuenta que eso podría estar incumpliendo el __Principio de Simple Responsabilidad__.
   
 http://blog.8thlight.com/uncle-bob/2014/05/08/SingleReponsibilityPrinciple.html
-###SOLID
+### SOLID
 
 **SOLID** es un acrónimo inglés para referirse a cinco de los principios que ya hemos visto:
 
@@ -238,7 +238,7 @@ http://blog.8thlight.com/uncle-bob/2014/05/08/SingleReponsibilityPrinciple.html
 
 Su propuesta es diseñar nuestro código y nuestras clases teniendo en cuenta esos cinco principios.
 
-###Polimorfismo
+### Polimorfismo
 
 - Utiliza el polimorfismo.
  
@@ -385,7 +385,7 @@ class DatabaseSystem implements RolePermissions {
 }
 ```
  
-###Acoplamientos Fuertes o Débiles.
+### Acoplamientos Fuertes o Débiles.
 
 En OOP el acoplamiento o dependencia de una clase con respecto a otra se suele definir como débil (__loosely coupled__) o fuerte (__tightly coupled__). En función del tipo de relación que mantienen ambas clases entre sí.
 
@@ -405,7 +405,7 @@ Otro modo de conseguir acomplamientos débiles es implementar el patrón de dise
  
 > **Recomendación:** Busca todas las líneas de tu código en las que usas la palabra clave `new` y comprueba si hay un modo mejor de escribir ese código utilizando inyección de dependencias.
 
-###Gestión de errores en los parámetros.
+### Gestión de errores en los parámetros.
 
 En cada método comprueba valida los valores recibidos y lanza una excepción si no son válidos.
 
@@ -428,7 +428,7 @@ En cada método comprueba valida los valores recibidos y lanza una excepción si
 
  Eso te permitirá mantener más simples tus tests. Ya que en el caso anterior, todos los tests que escribas deberán tener en cuenta cada una de las acciones realizadas en el constructor de la clase.
 
-###Fuentes y más información:
+### Fuentes y más información:
 [From Stupid to Solid Code] (http://williamdurand.fr/2013/07/30/from-stupid-to-solid-code/)
 [3 simple steps to Ubiquitous Language ] (http://www.giorgiosironi.com/2010/02/3-simple-steps-to-ubiquitous-language.html)
 [La Ubicuidad del Lenguaje] (https://wigahluk.wordpress.com/2007/08/24/la-ubicuidad-del-lenguaje/)
